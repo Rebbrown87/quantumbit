@@ -1,0 +1,6 @@
+services:
+  quantumjvmlibmain:
+    image: quantumjvmlibmain
+    build:
+      context: .
+      dockerfile: ./Dockerfile
